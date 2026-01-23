@@ -29,7 +29,7 @@ Coders: 16 (incluyendo las nuevas Jennifers).
 
 Tutores: 5.
 
-Total Comunidad: 22 (¿Espera... no deberían ser 21?).
+Total Comunidad: 20 (¿Espera... no deberían ser 21?).
 
 ¿Qué ha pasado? Java ha detectado que "Cristina" existe en ambos sets. Al realizar un addAll(), el HashSet protege la integridad de los datos eliminando automáticamente el duplicado. ¡Magia de colecciones!
 
