@@ -23,13 +23,13 @@ Concepto: Estructura de unicidad (HashSet).
 Aprendizaje: Gestión de datos únicos, rapidez en búsquedas y unión de colecciones.
 
 🕵️‍♀️ El Misterio de Cristina (The Bug/Feature)
-Si ejecutas el archivo CodersSet.java, notarás algo curioso en la consola:
+Si ejecutas el archivo CodersSet.java, notarás algo curioso al final de la consola:
 
-Coders: 17 (incluyendo las nuevas Jennifers).
+Coders: 16 (incluyendo las nuevas Jennifers).
 
 Tutores: 5.
 
-Total Comunidad: 21 (¿Espera... no deberían ser 22?).
+Total Comunidad: 22 (¿Espera... no deberían ser 21?).
 
 ¿Qué ha pasado? Java ha detectado que "Cristina" existe en ambos sets. Al realizar un addAll(), el HashSet protege la integridad de los datos eliminando automáticamente el duplicado. ¡Magia de colecciones!
 
@@ -39,3 +39,5 @@ Java 21 (Uso de addFirst, addLast).
 Interoperabilidad: Conversión de Array a List mediante Arrays.asList().
 
 Similitud SQL: Relación de métodos con comandos SELECT, DELETE y TRUNCATE.
+
+https://www.canva.com/design/DAG_MGEmNxk/X66a7baGCIq0YGwGwU1JDw/edit?utm_content=DAG_MGEmNxk&utm_campaign=designshare&utm_medium=link2&utm_source=sharebutton

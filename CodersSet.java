@@ -68,7 +68,6 @@ public class CodersSet {
 
         // Limpieza del Set, se acaba nuestra promocion P8 = TRUNCATE
         femCodersP8.clear();
-        System.out.println(femCodersP8.size());
-
+        System.out.println("\nSet de Fem Coders preparado para la P9: " + femCodersP8.size());
     }
 }
